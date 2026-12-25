@@ -30,30 +30,78 @@ h1 {
   background-color: yellow;
 }
 
-@keyframes retro-blink-bg {
+@keyframes blink-border {
   0%, 49% {
-    background-color: yellow;
+    border-color: #ff0000;
+    background-color: #ffff00;
   }
   50%, 100% {
-    background-color: red;
+    border-color: #0000ff;
+    background-color: #fff04d;
   }
 }
 
-@keyframes retro-blink-text {
+@keyframes blink-red-blue {
   0%, 49% {
-    color: red;
+    color: #ff0000;
   }
   50%, 100% {
-    color: yellow;
+    color: #0000ee;
   }
 }
 
-#free_bitcoin_item {
-  animation: retro-blink-bg 0.8s steps(1, end) infinite;
+@keyframes coin-flicker {
+  0%, 69% {
+    opacity: 1;
+  }
+  70%, 100% {
+    opacity: 0.35;
+  }
+}
+
+@keyframes retro-blink-visibility {
+  0%, 64% {
+    visibility: visible;
+  }
+  65%, 100% {
+    visibility: hidden;
+  }
+}
+
+#main_news_list #free_bitcoin_item {
+  border: 2px dashed #ff0000;
+  background-color: #ffff00;
+  animation: blink-border 0.55s steps(1, end) infinite;
 }
 
 #free_bitcoin_item a {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 8px;
   font-weight: bold;
-  animation: retro-blink-text 0.8s steps(1, end) infinite;
+  text-decoration: underline;
+}
+
+#free_bitcoin_item .btc-label {
+  animation: blink-red-blue 0.55s steps(1, end) infinite;
+}
+
+#free_bitcoin_item .coin-gif {
+  width: 24px;
+  height: 24px;
+  image-rendering: pixelated;
+  vertical-align: middle;
+  animation: coin-flicker 0.55s steps(1, end) infinite;
+}
+
+#free_bitcoin_item .new-badge {
+  display: inline-block;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  background-color: #ff0000;
+  color: #ffff00;
+  padding: 1px 4px;
+  text-decoration: none;
+  animation: retro-blink-visibility 0.55s steps(1, end) infinite;
 }

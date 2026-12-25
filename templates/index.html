@@ -12,7 +12,12 @@
         </li>
       {% endfor %}
       <li class="news-items" id="free_bitcoin_item">
-        <a href="{{ url_for('free_bitcoin') }}">Free Bitcoin</a>
+        <a href="{{ url_for('free_bitcoin') }}">
+          <img class="coin-gif" src="{{ url_for('static', filename='img/bitcoin.gif') }}" alt="Bitcoin" />
+          <span class="btc-label">Free Bitcoin</span>
+          <img class="coin-gif" src="{{ url_for('static', filename='img/bitcoin.gif') }}" alt="Bitcoin" />
+          <span class="new-badge">NEW!</span>
+        </a>
       </li>
     </ul> 
 
