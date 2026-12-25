@@ -49,3 +49,7 @@ def create_news_item():
                          request.form['body'])
     news_items[item['id']] = item
     return redirect(url_for('index'))
+
+@app.route('/free-bitcoin/')
+def free_bitcoin():
+    return redirect('https://www.youtube.com/watch?v=dQw4w9WgXcQ')

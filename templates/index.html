@@ -37,5 +37,9 @@
       Body: <textarea name="body"></textarea><br />
       <input type="submit" value="Save"/>
     </form>
+
+    <form action="{{ url_for('free_bitcoin') }}" method="GET">
+      <button type="submit" class="bitcoin-btn">Free Bitcoin</button>
+    </form>
   </body>
 </html>
