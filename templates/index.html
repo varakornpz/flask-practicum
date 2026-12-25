@@ -41,8 +41,11 @@
     </ul>
 
     <form action="{{ url_for('create_news_item') }}" method="POST">
-      Title: <input name="title"/><br />
-      Body: <textarea name="body"></textarea><br />
+      Title: <input name="title" maxlength="120" required /><br />
+      Body: <textarea name="body" maxlength="2000" required></textarea><br />
+      {% if require_secret %}
+        Secret: <input type="password" name="secret" required /><br />
+      {% endif %}
       <input type="submit" value="Save"/>
     </form>
   </body>
