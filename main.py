@@ -34,6 +34,16 @@ def get_post_secret():
     return os.environ.get('POST_SECRET', '').strip()
 
 
+@app.context_processor
+def inject_asset_version():
+    css_path = os.path.join(app.static_folder, 'css', 'style.css')
+    try:
+        css_v = int(os.path.getmtime(css_path))
+    except OSError:
+        css_v = 1
+    return {'css_v': css_v}
+
+
 @app.after_request
 def add_security_headers(response):
     response.headers.setdefault('X-Content-Type-Options', 'nosniff')

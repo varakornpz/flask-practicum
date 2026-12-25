@@ -1,6 +1,6 @@
 <html>
   <head>
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css', v=css_v) }}">
   </head>
   <body>
     <h1>Hello!! {{ name }}</h1>
@@ -16,7 +16,6 @@
           <img class="coin-gif" src="{{ url_for('static', filename='img/bitcoin.gif') }}" alt="Bitcoin" />
           <span class="btc-label">Free Bitcoin</span>
           <img class="coin-gif" src="{{ url_for('static', filename='img/bitcoin.gif') }}" alt="Bitcoin" />
-          <span class="new-badge">NEW!</span>
         </a>
       </li>
     </ul> 
