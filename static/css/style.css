@@ -2,3 +2,30 @@ h1 {
   background: gray;
   padding: 20px;
 }
+
+.news-items {
+  margin: 10px 0;
+}
+
+#main_news_list .news-items {
+  border: 1px solid gray;
+  padding: 5px;
+}
+
+.highlight {
+  color: red;
+}
+
+#news_item_2 {
+  background-color: green;
+  font-size: 1.5em;
+}
+
+#news_item_2 a {
+  color: white;
+}
+
+.news-items .highlight {
+  font-size: 1.5em;
+  background-color: yellow;
+}
